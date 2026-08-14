@@ -27,7 +27,7 @@ Because ASynX does not currently utilise a paid enterprise code-signing certific
 <summary>🖼️ <b>Click to view application gallery</b></summary>
 <br>
 
-| Main Dashboard | Settings & Configuration |
+| Sync Matrix & Dashboard (Cyberpunk Black Mode) | Sync Matrix & Dashboard (Light Mode) |
 | :---: | :---: |
 | <img width="100%" src="https://github.com/user-attachments/assets/47f1e632-902f-43a0-93f0-899697cc670c" alt="ASynX App Dashboard"> | <img width="100%" src="https://github.com/user-attachments/assets/1d02b51c-2046-4036-ab53-f355194ce521" alt="ASynX Settings View"> |
 | **Synchronisation Progress** | **Library View** |
