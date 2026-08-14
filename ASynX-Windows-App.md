@@ -23,9 +23,16 @@ Because ASynX does not currently utilise a paid enterprise code-signing certific
 ---
 
 # Screenshots of Windows 11 App
-![ASynX Screenshot 1](https://github.com/user-attachments/assets/47f1e632-902f-43a0-93f0-899697cc670c)
-![ASynX Screenshot 2](https://github.com/user-attachments/assets/1d02b51c-2046-4036-ab53-f355194ce521)
-![ASynX Screenshot 3](https://github.com/user-attachments/assets/4fdd84d4-aed0-40a7-8c05-085d89f60e53)
-![ASynX Screenshot 4](https://github.com/user-attachments/assets/efe9a74b-497e-4f7c-b974-4b1436f822c3)
-![ASynX Screenshot 5](https://github.com/user-attachments/assets/a9eef8b4-dbdf-4672-930b-957b17f090a4)
-![ASynX Screenshot 6](https://github.com/user-attachments/assets/59da8753-9a6c-4507-97ca-8e6cdf916eb8)
+<details>
+<summary>🖼️ <b>Click to view application gallery</b></summary>
+<br>
+
+| Main Dashboard | Settings & Configuration |
+| :---: | :---: |
+| <img width="100%" src="https://github.com/user-attachments/assets/47f1e632-902f-43a0-93f0-899697cc670c" alt="ASynX App Dashboard"> | <img width="100%" src="https://github.com/user-attachments/assets/1d02b51c-2046-4036-ab53-f355194ce521" alt="ASynX Settings View"> |
+| **Synchronisation Progress** | **Library View** |
+| <img width="100%" src="https://github.com/user-attachments/assets/4fdd84d4-aed0-40a7-8c05-085d89f60e53" alt="ASynX Sync Progress"> | <img width="100%" src="https://github.com/user-attachments/assets/efe9a74b-497e-4f7c-b974-4b1436f822c3" alt="ASynX Library Viewer"> |
+| **Advanced Options** | **Theme Details** |
+| <img width="100%" src="https://github.com/user-attachments/assets/a9eef8b4-dbdf-4672-930b-957b17f090a4" alt="ASynX Advanced Options"> | <img width="100%" src="https://github.com/user-attachments/assets/59da8753-9a6c-4507-97ca-8e6cdf916eb8" alt="ASynX Theming Interface"> |
+
+</details>
