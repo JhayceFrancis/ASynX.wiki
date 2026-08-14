@@ -29,10 +29,10 @@ Because ASynX does not currently utilise a paid enterprise code-signing certific
 
 | Sync Matrix & Dashboard (Cyberpunk Black Mode) | Sync Matrix & Dashboard (Light Mode) |
 | :---: | :---: |
-| <img width="100%" src="https://github.com/user-attachments/assets/47f1e632-902f-43a0-93f0-899697cc670c" alt="ASynX App Dashboard"> | <img width="100%" src="https://github.com/user-attachments/assets/1d02b51c-2046-4036-ab53-f355194ce521" alt="ASynX Settings View"> |
-| **Synchronisation Progress** | **Library View** |
-| <img width="100%" src="https://github.com/user-attachments/assets/4fdd84d4-aed0-40a7-8c05-085d89f60e53" alt="ASynX Sync Progress"> | <img width="100%" src="https://github.com/user-attachments/assets/efe9a74b-497e-4f7c-b974-4b1436f822c3" alt="ASynX Library Viewer"> |
-| **Advanced Options** | **Theme Details** |
-| <img width="100%" src="https://github.com/user-attachments/assets/a9eef8b4-dbdf-4672-930b-957b17f090a4" alt="ASynX Advanced Options"> | <img width="100%" src="https://github.com/user-attachments/assets/59da8753-9a6c-4507-97ca-8e6cdf916eb8" alt="ASynX Theming Interface"> |
+| <img width="100%" src="https://github.com/user-attachments/assets/47f1e632-902f-43a0-93f0-899697cc670c" alt="ASynX App Dashboard in Cyberpunk Black Theme"> | <img width="100%" src="https://github.com/user-attachments/assets/1d02b51c-2046-4036-ab53-f355194ce521" alt="ASynX Dashboard in Light Theme"> |
+| **Conflict Resolution Tab** | **Plex Media Server & Tautulli Automation Suite** |
+| <img width="100%" src="https://github.com/user-attachments/assets/4fdd84d4-aed0-40a7-8c05-085d89f60e53" alt="ASynX Resolve mismatches between Simkl, MAL, and AniList."> | <img width="100%" src="https://github.com/user-attachments/assets/efe9a74b-497e-4f7c-b974-4b1436f822c3" alt="ASynX Plex & Tautulli Webhooks"> |
+| **Browser Plugin Companion** | **Settings, Remote, & Credentials** |
+| <img width="100%" src="https://github.com/user-attachments/assets/a9eef8b4-dbdf-4672-930b-957b17f090a4" alt="ASynX Browser Plugin Companion"> | <img width="100%" src="https://github.com/user-attachments/assets/59da8753-9a6c-4507-97ca-8e6cdf916eb8" alt="ASynX Settings, Remote Docker Configurator & API Keys"> |
 
 </details>
