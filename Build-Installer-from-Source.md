@@ -15,3 +15,13 @@ The generated setup file will be created in the `release/` directory (e.g., `rel
 
 Execute generated setup file. 
 [Next: Run the setup](https://github.com/JhayceFrancis/ASynX/wiki/Windows-App-Release-Installation#2-run-the-setup)
+
+---
+
+# 📜 Available Scripts
+
+- `npm run dev` - Start local development server with Vite middleware.
+- `npm run build` - Compile React frontend and bundle Express server into `dist/`.
+- `npm start` - Launch bundled production Node server (`dist/server.cjs`).
+- `npm run build:exe` - Generate standalone Windows `.exe` installer.
+- `npm run lint` - Perform TypeScript type validation.
