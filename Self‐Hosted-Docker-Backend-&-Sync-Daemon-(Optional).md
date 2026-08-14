@@ -23,13 +23,8 @@ services:
     restart: unless-stopped
     ports:
       - "3000:3000"
-    environment:
-      - PORT=3000
-      - HOST=0.0.0.0
-      - APP_URL=[https://sync.yourdomain.com](https://sync.yourdomain.com)
-      - DATA_DIR=/app/data
-      - REMOTE_SYNC_API_KEY=your_secure_random_string
-      - GEMINI_API_KEY=your_optional_gemini_key
+    env_file:
+      - .env
     volumes:
       - ./asynx-data:/app/data
 ```
@@ -42,7 +37,36 @@ services:
 * **`REMOTE_SYNC_API_KEY`**: A vital security implementation. This acts as the master authentication token preventing unauthorised clients or external actors from triggering synchronisation endpoints.
 * **`volumes: ["./asynx-data:/app/data"]`**: Mounts a persistent folder on your host machine (`./asynx-data`) to the internal container directory. If the container is destroyed or updated, your database and settings remain securely intact on your host drive.
 
-### 2. Booting the Server
+---
+
+### 2. Environment Configuration (`.env`):
+```yaml
+environment:
+  - PORT=3000
+  - HOST=0.0.0.0
+  - REMOTE_SYNC_API_KEY=your_secure_random_key_here
+  - GEMINI_API_KEY=your_optional_gemini_key
+  # Optional initial credentials
+  - ANILIST_ACCESS_TOKEN=
+  - SIMKL_CLIENT_ID=
+  - MAL_CLIENT_ID=
+```
+
+### 2.1. Environment Variables (`.env.example`)
+
+| Variable | Description | Default |
+| :--- | :--- | :--- |
+| `PORT` | Web server listening port | `3000` |
+| `HOST` | Bind address for Express server | `0.0.0.0` |
+| `APP_URL` | Base URL used for generating webhooks | `http://localhost:3000` |
+| `DATA_DIR` | Custom directory for encrypted DB file | Project root / userData |
+| `REMOTE_SYNC_API_KEY` | API Key required for remote sync server endpoints | Auto-generated |
+| `GEMINI_API_KEY` | Optional key for AI-assisted conflict resolution | None |
+| `SSL_KEY_PATH` / `SSL_CERT_PATH` | Path to TLS private key / certificate for HTTPS | None |
+
+---
+
+### 3. Booting the Server
 
 Execute the following commands in your terminal within the directory containing your `docker-compose.yml` file:
 
@@ -58,7 +82,7 @@ docker logs -f asynx-backend
 * **`up -d`**: The `-d` flag ("detached mode") runs the container entirely in the background, keeping your current terminal session free for other administrative commands.
 * **`logs -f`**: The `-f` flag ("follow") attaches to the container's output stream, allowing you to watch the real-time console logs and verify the Express server has successfully booted and bound to the assigned port. Press `Ctrl + C` to exit the log stream.
 
-### 3. Connecting the Windows App to the Daemon
+### 4. Connecting the Windows App to the Daemon
 
 Once your self-hosted backend is active, link your installed desktop client:
 
