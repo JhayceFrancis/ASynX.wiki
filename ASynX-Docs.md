@@ -1,5 +1,5 @@
-# Download & Installation Guide
-## Windows App
+# Windows App
+## Download & Installation Guide
 Follow these steps to download and install the latest version of ASynX for Windows:
 
 ## 1. Download the Installer
