@@ -1,4 +1,4 @@
-## Download & Installation Guide
+# Download & Installation Guide
 Follow these steps to download and install the latest version of ASynX for Windows:
 
 ## 1. Download the Installer
@@ -22,7 +22,7 @@ Because ASynX does not currently utilise a paid enterprise code-signing certific
 
 ---
 
-## Screenshots of Windows 11 App
+# Screenshots of Windows 11 App
 ![ASynX Screenshot 1](https://github.com/user-attachments/assets/47f1e632-902f-43a0-93f0-899697cc670c)
 ![ASynX Screenshot 2](https://github.com/user-attachments/assets/1d02b51c-2046-4036-ab53-f355194ce521)
 ![ASynX Screenshot 3](https://github.com/user-attachments/assets/4fdd84d4-aed0-40a7-8c05-085d89f60e53)
