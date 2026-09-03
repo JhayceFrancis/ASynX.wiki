@@ -17,7 +17,7 @@ ASynX is built for multiple deployment methods depending on your tracking needs:
 ---
 
 ## 2. Docker Daemon (Headless Syncing)
-Keep your Webhooks processing 24/7 without keeping your PC running. **Refer to [.env.example] for detailed docker-compose.yml template.**
+Keep your Webhooks processing 24/7 without keeping your PC running. **Refer to ```.env.example``` for detailed docker-compose.yml template.**
 ```yaml
 version: '3.8'
 services:
@@ -32,8 +32,7 @@ services:
       - ./data:/app/data
     restart: unless-stopped
 ```
-
-### [Read more: 'Self‐Hosted Docker Backend & Sync Daemon (Optional)']('https://github.com/JhayceFrancis/ASynX/wiki/Self%E2%80%90Hosted-Docker-Backend-&-Sync-Daemon-(Optional)')
+   [Read more: 'Self‐Hosted Docker Backend & Sync Daemon (Optional)']('https://github.com/JhayceFrancis/ASynX/wiki/Self%E2%80%90Hosted-Docker-Backend-&-Sync-Daemon-(Optional)')
 
 ---
 
@@ -43,5 +42,5 @@ Intercept video streams on Crunchyroll, Netflix, and HiDive directly from the we
 - Extract it, go to `chrome://extensions` in Chromium browsers, enable **Developer Mode**, and **Load Unpacked**.
 - Click the plugin icon, enter your Docker/Desktop API Key, and enable **IDP Auto-Sync**.
 
-===
-
+---
+---
